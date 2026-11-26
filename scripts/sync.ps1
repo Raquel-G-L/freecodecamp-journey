@@ -60,7 +60,7 @@ Invoke-Git add -A
 # git diff --cached --quiet: 0 = sin cambios, 1 = hay cambios
 & $script:GitBin diff --cached --quiet
 if ($LASTEXITCODE -eq 0) {
-    Write-Host 'No hay cambios nuevos. ¿Pegaste el código en la carpeta del módulo?' -ForegroundColor Yellow
+    Write-Host 'No hay cambios nuevos. ¿Pegaste el código en la carpeta del proyecto?' -ForegroundColor Yellow
     return
 }
 
