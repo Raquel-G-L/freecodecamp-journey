@@ -23,3 +23,6 @@ build/
 .env.*
 !.env.example
 secrets.*
+
+# Guía privada de uso (solo en este equipo, no se publica)
+INSTRUCCIONES_LOCAL.md
