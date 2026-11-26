@@ -18,14 +18,15 @@ historial y en el gráfico de contribuciones.
 
 ## 📊 Progreso
 
-| Módulo | Ejercicios | Estado | Última actualización |
-| --- | --- | --- | --- |
-| 00 · Proyectos iniciales | 5 | ✅ Importados | 2026-11-26 |
-| 01 · HTML | — | ⏳ En curso | — |
-| 02 · CSS | — | ⏳ Pendiente | — |
-| 03 · JavaScript | — | ⏳ Pendiente | — |
+| Proyecto | Tecnologías | Estado |
+| --- | --- | --- |
+| AppPhotoCat | HTML | ✅ Terminado |
+| Cafe Menu | HTML, CSS | ✅ Terminado |
+| Color Markers | HTML, CSS | ✅ Terminado |
+| Formulario | HTML, CSS | ✅ Terminado |
+| Formulario de registro | HTML, CSS | ✅ Terminado |
 
-> Actualiza esta tabla cuando cambies de módulo o cuando termines una sección.
+> Actualiza esta tabla cada vez que añadas un proyecto nuevo.
 
 ---
 
@@ -33,24 +34,26 @@ historial y en el gráfico de contribuciones.
 
 ```
 freecodecamp-journey/
-├── 00-proyectos-fcc/ # 5 proyectos iniciales importados (HTML y CSS)
-├── 01-html/          # maquetación, semántica, formularios
-├── 02-css/           # selectores, layout, flexbox, grid, responsive
-├── 03-javascript/    # variables, funciones, DOM, eventos
-└── scripts/
-    ├── sync.ps1      # script principal
-    └── sync.cmd      # envoltorio para Windows (evita bloqueos de PowerShell)
+├── 00-proyectos-fcc/   # todos los proyectos y ejercicios terminados
+│   ├── AppPhotoCat/
+│   ├── Cafe Menu/
+│   ├── Color Markers/
+│   ├── Formulario/
+│   └── Formulario de registro/
+└── scripts/            # se conserva: es lo que sube los cambios
+    ├── sync.ps1
+    └── sync.cmd
 ```
 
-Un archivo por ejercicio. Ejemplos de nombre: `01-estructura-semantica.html`,
-`02-formulario-validacion.html`, `03-contador-dom.js`.
+Una carpeta por proyecto. Ejemplos de nombre: `06-calculadora-js`,
+`07-landing-page`, `08-automatizacion-python`.
 
 ---
 
 ## 🚀 Cómo subir un ejercicio
 
 1. Termina el ejercicio en freeCodeCamp y copia tu código.
-2. Pégalo en un archivo dentro de la carpeta del módulo correspondiente.
+2. Crea una carpeta con su nombre dentro de `00-proyectos-fcc/` y pega ahí los archivos.
 3. Desde la raíz del repositorio ejecuta:
 
 ```powershell
