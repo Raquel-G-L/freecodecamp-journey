@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario   
+ de Encuesta</title>
+    <link rel="stylesheet" href="styles.css">   
+ </head>
+<body>
+    <h1 id="title" class="centered-text">Formulario de Encuesta</h1>
+    <p id="description" class="centered-text">Por favor, completa la siguiente encuesta.</p>
+
+    <form id="survey-form">   
+
+        <label for="name-label">Nombre:</label>
+        <input type="text" id="name" name="name" required placeholder="Ingrese su nombre completo">
+
+        <label for="email-label">Correo electrónico:</label>
+        <input type="email" id="email" name="email" required placeholder="ejemplo@correo.com">
+
+        <label for="number-label">Número:</label>
+        <input type="number" id="number" name="number" min="1" max="100" required placeholder="Ingrese un número entre 1 y 100">
+
+        <label for="dropdown">Selecciona una opción:</label>
+        <select id="dropdown" name="dropdown">
+            <option value="opcion1">Opción 1</option>
+            <option value="opcion2">Opción 2</option>   
+
+        </select>
+
+        <label>Selecciona tus opciones favoritas:</label>
+        <input type="checkbox" value="opcionA"> Opción A
+        <input type="checkbox" value="opcionB"> Opción B
+        <input type="checkbox" value="opcionC"> Opción C
+
+        <label for="comments">Comentarios adicionales:</label>
+        <textarea id="comments" name="comments" rows="4" placeholder="Deja tus comentarios aquí"></textarea>
+
+        <button type="submit" id="submit">Enviar</button>
+    </form>
+
+    <script src="script.js"></script> </body>
+</html>

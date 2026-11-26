@@ -20,6 +20,7 @@ historial y en el gráfico de contribuciones.
 
 | Módulo | Ejercicios | Estado | Última actualización |
 | --- | --- | --- | --- |
+| 00 · Proyectos iniciales | 5 | ✅ Importados | 2026-11-26 |
 | 01 · HTML | — | ⏳ En curso | — |
 | 02 · CSS | — | ⏳ Pendiente | — |
 | 03 · JavaScript | — | ⏳ Pendiente | — |
@@ -32,6 +33,7 @@ historial y en el gráfico de contribuciones.
 
 ```
 freecodecamp-journey/
+├── 00-proyectos-fcc/ # 5 proyectos iniciales importados (HTML y CSS)
 ├── 01-html/          # maquetación, semántica, formularios
 ├── 02-css/           # selectores, layout, flexbox, grid, responsive
 ├── 03-javascript/    # variables, funciones, DOM, eventos
