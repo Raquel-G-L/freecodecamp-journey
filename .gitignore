@@ -1,0 +1,25 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos temporales y logs
+*.tmp
+*.log
+
+# Dependencias y build (por si algún día metes un proyecto con npm)
+node_modules/
+dist/
+build/
+
+# Secretos: nunca subir credenciales
+.env
+.env.*
+!.env.example
+secrets.*
